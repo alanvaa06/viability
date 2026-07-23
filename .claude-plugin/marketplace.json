@@ -1,0 +1,15 @@
+{
+  "name": "viability",
+  "description": "Viability — adversarial project-viability pipeline: from empty folder to a Go/Pivot/No-Go verdict and an HTML dossier.",
+  "owner": {
+    "name": "Alan Vazquez",
+    "email": "alanvaa.06@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "viability",
+      "source": "./",
+      "description": "Six-skill pipeline: manifest scaffold, founder intake with resource harvesting, verified market research (dual TAM, 2-source rule), unit-economics Excel model with mandatory QA, deterministic adversarial gate (5 critics, Go/Pivot/No-Go), and a self-contained HTML dossier."
+    }
+  ]
+}

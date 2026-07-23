@@ -1,0 +1,14 @@
+{
+  "name": "viability",
+  "displayName": "Viability",
+  "version": "1.0.0",
+  "description": "Adversarial viability pipeline for project ideas: scaffold -> founder intake (with resource harvesting) -> verified market research -> unit-economics financial model -> deterministic Go/Pivot/No-Go gate with 5 adversarial critics -> self-contained HTML dossier.",
+  "author": {
+    "name": "Alan Vazquez",
+    "email": "alanvaa.06@gmail.com"
+  },
+  "homepage": "https://github.com/alanvaa06/viability",
+  "repository": "https://github.com/alanvaa06/viability",
+  "license": "MIT",
+  "keywords": ["viability", "go-no-go", "adversarial", "market-research", "financial-model", "founder", "pre-seed", "gate"]
+}
